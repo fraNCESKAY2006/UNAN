@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Join UNAN-YW | Volunteer & Membership Form</title>
+  <link rel="shortcut icon" href="../assets/unan .png" type="image/x-icon">
+  <link rel="stylesheet" href="../Css/General.css">
+  <link rel="stylesheet" href="../Css/FormPage.css">
+</head>
+<body>
+
+   <header class="header">
+      <div class="container">
+        <div class="nav-wrapper">
+          <div class="logo">
+            <img src="../assets/unan white.png" class="default-logo" alt="UNA Youth Wing Logo">
+            <img src="../assets/unan .png" alt="UNA Youth Wing Logo" class="logo-img scrolled-logo">
+            <span>United Nations Association <br /><small>of Nigerian Youth Wing</small></span>
+          </div>
+
+          <div class="menu-toggle">☰</div>
+          
+          <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="AboutPage.html">About</a>
+
+            <!-- Dropdown wrapper -->
+            <div class="dropdown ">
+              <button class="dropbtn" >Get Involved ▾</button>
+              <div class="dropdown-content">
+                <a href="GetInvolved.html">Programs</a>
+                <a href="#resources">Resources</a>
+              </div>
+            </div>
+
+            <a href="#news">News</a>
+            <!-- <a href="#events">Events</a> -->
+          </nav>
+        </div>
+      </div>
+    </header>
+
+<!-- HERO -->
+<section class="form-hero">
+  <h1>Join the UNAN Youth Wing</h1>
+  <p>Fill out the form below to become a member or volunteer with us.</p>
+</section>
+
+<!-- FORM SECTION -->
+<section class="form-section container">
+  <div class="form-wrapper">
+
+    <h2>Registration Form</h2>
+    <p>Please fill in your details. Our team will contact you shortly.</p>
+
+    <form action="#" method="POST" class="unan-form">
+
+      <div class="input-group">
+        <label>Full Name</label>
+        <input type="text" name="email" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="input-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="input-group">
+        <label>Phone Number</label>
+
+        <input type="tel" name="phone"
+            pattern="^\+?\d{7,15}$"
+            title="Enter a valid phone number (digits only, 7–15 characters)"
+            placeholder="Enter your phone number" required>
+      </div>
+
+      <div class="input-group">
+        <label>Profession</label>
+        <input type="text" 
+            title="Enter Your Profession"
+            placeholder="Enter Your Profession" required>
+      </div>
+
+      <div class="input-group">
+        <label>Age Range</label>
+        <select required>
+          <option value="">Select age range</option>
+          <option>13 – 17</option>
+          <option>18 – 24</option>
+          <option>25 – 30</option>
+          <option>31 – 35</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label>State of Residence</label>
+        <select required>
+          <option value="">Select your state</option>
+          <option>Abia</option><option>Adamawa</option><option>Akwa Ibom</option>
+          <option>Anambra</option><option>Bauchi</option><option>Bayelsa</option>
+          <option>Benue</option><option>Borno</option><option>Cross River</option>
+          <option>Delta</option><option>Ebonyi</option><option>Edo</option>
+          <option>Ekiti</option><option>Enugu</option><option>Gombe</option>
+          <option>Imo</option><option>Jigawa</option><option>Kaduna</option>
+          <option>Kano</option><option>Katsina</option><option>Kebbi</option>
+          <option>Kogi</option><option>Kwara</option><option>Lagos</option>
+          <option>Nasarawa</option><option>Niger</option><option>Ogun</option>
+          <option>Ondo</option><option>Osun</option><option>Oyo</option>
+          <option>Plateau</option><option>Rivers</option><option>Sokoto</option>
+          <option>Taraba</option><option>Yobe</option><option>Zamfara</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label>years of experience in sdg advocacy</label>
+        <select required>
+          <option value="">Choose option</option>
+          <option>1 - 3 years</option>
+          <option>3 - 5 years</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label>Are you joining as?</label>
+        <select required>
+          <option value="">Choose option</option>
+          <option>Volunteer</option>
+          <option>Member</option>
+          <option>Partner</option>
+          <option>State Chapter Coordinator</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label>Why would you like to join?</label>
+        <textarea placeholder="Tell us briefly why you want to join..." required></textarea>
+      </div>
+
+      <button class="btn btn-primary submit-btn" type="submit">Submit Form</button>
+    </form>
+  </div>
+</section>
+
+<script src="/script.js"></script>
+
+</body>
+</html>
